@@ -40,3 +40,10 @@ The objective of this project is to clean retail sales transaction records, iden
 6. Conclusion
 
 The retail sales dataset was processed through data cleaning and validation steps to improve data quality and consistency. The cleaned dataset and supporting evidence are maintained in the GitHub repository.
+
+Original Records: 526
+Duplicate Records removed: 25
+Records after duplicate removal: 501
+Invalid dates: 9
+Invalid/missing prices: 8
+Invalid categories: 0 
